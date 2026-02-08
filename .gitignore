@@ -1,0 +1,21 @@
+﻿# .NET MAUI / .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vs/
+*.vscode/
+packages/
+node_modules/
+# Android
+**/obj/
+**/bin/
+**/*.apk
+**/*.aab
+# iOS
+**/*.ipa
+**/build/
+# Others
+.DS_Store
+Thumbs.db
